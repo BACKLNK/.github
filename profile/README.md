@@ -7,8 +7,9 @@
 
 <p align="center">
   <a href="https://backlnk.com"><img alt="Website: backlnk.com" src="https://img.shields.io/badge/website-backlnk.com-2f5bea?style=flat-square"></a>
-  <a href="https://backlnk.com/tools"><img alt="15 free SEO and AI-visibility tools" src="https://img.shields.io/badge/free_tools-15-2f5bea?style=flat-square"></a>
+  <a href="https://backlnk.com/tools"><img alt="17 free SEO and AI-visibility tools" src="https://img.shields.io/badge/free_tools-17-2f5bea?style=flat-square"></a>
   <a href="https://github.com/BACKLNK/backlnk-mcp"><img alt="Remote MCP server for AI agents" src="https://img.shields.io/badge/MCP-remote_server-0f1b2d?style=flat-square"></a>
+  <a href="https://github.com/BACKLNK/github-action"><img alt="GitHub Action for pull request previews" src="https://img.shields.io/badge/GitHub_Action-PR_previews-0f1b2d?style=flat-square"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.backlnk"><img alt="Official MCP Registry: com.backlnk/backlnk" src="https://img.shields.io/badge/MCP_Registry-com.backlnk%2Fbacklnk-0f1b2d?style=flat-square"></a>
   <a href="https://backlnk.com/research/ai-crawler-access-2026-11"><img alt="Open dataset under CC BY 4.0" src="https://img.shields.io/badge/dataset-CC_BY_4.0-12b76a?style=flat-square"></a>
 </p>
@@ -23,9 +24,10 @@ gives AI coding agents the same checks through an MCP server.
 
 | | What it does |
 | --- | --- |
-| **[Free SEO & AI-visibility tools](https://backlnk.com/tools)** | 15 checks on your live pages: no sign-up, saved reports, findings most important first. |
+| **[Free SEO & AI-visibility tools](https://backlnk.com/tools)** | 17 tools for your live pages: no sign-up, saved reports, findings most important first. |
 | **[Free full website audit](https://backlnk.com/tools/full-audit)** | Every check on one website, delivered as one PDF report by e-mail with a private online version. |
 | **[MCP server & API for AI agents](https://github.com/BACKLNK/backlnk-mcp)** | Claude Code, Cursor or VS Code check a page, fix the code and verify the fix. Free key, 100 checks a day. |
+| **[GitHub Action for pull requests](https://github.com/BACKLNK/github-action)** | Checks every pull request's preview deployment against production: what is new, fixed and still open, in one PR comment. Same free key. |
 | **[AI Crawler Policy Builder](https://backlnk.com/tools/ai-crawler-policy)** | Allow AI search, block AI training: the exact robots.txt lines, explained per vendor. |
 | **[Free site monitor](https://backlnk.com/tools/site-monitor)** | A weekly check of robots.txt, noindex, redirects and the sitemap, with an e-mail when something changes. |
 | **[Research & open data](https://backlnk.com/research/ai-crawler-access-2026-11)** | How the 10,000 most popular websites treat AI crawlers, with the full dataset under CC BY 4.0. |
@@ -39,6 +41,7 @@ gives AI coding agents the same checks through an MCP server.
 | [Redirect & HTTP Header Checker](https://backlnk.com/tools/redirect-header-checker) | [Answer Snippet Extractor](https://backlnk.com/tools/answer-snippet-extractor) | [Duplicate & Thin Content Finder](https://backlnk.com/tools/duplicate-content-finder) |
 | [Sitemap Hygiene Auditor](https://backlnk.com/tools/sitemap-auditor) | [Entity Signal & Schema Checker](https://backlnk.com/tools/entity-schema-checker) | [Image SEO Audit](https://backlnk.com/tools/image-seo-audit) |
 | [Hreflang Validator](https://backlnk.com/tools/hreflang-validator) | [Intent & Service Focus Analyzer](https://backlnk.com/tools/intent-focus-analyzer) | [Page Speed Test (Lab)](https://backlnk.com/tools/page-speed-test) |
+| [Keyword-to-Page Match](https://backlnk.com/tools/keyword-page-match) | [Content Grader & Readability Checker](https://backlnk.com/tools/content-grader) | |
 
 ## BACKLNK inside your AI agent
 
@@ -54,6 +57,22 @@ claude mcp add --transport http backlnk https://backlnk.com/mcp --header "Author
 
 `verify_fixes` re-runs the check and reports what is **fixed**, **new**, **still open** or **could not be re-checked**.
 Setup for Cursor, VS Code and the REST API: **[BACKLNK/backlnk-mcp](https://github.com/BACKLNK/backlnk-mcp)**.
+
+## BACKLNK in your pull requests
+
+The GitHub Action runs the same checks on each pull request's preview deployment, compares the page with production
+rule by rule and keeps one pull request comment up to date: findings **new on this PR**, **fixed on this PR** and
+**still open**. What could not be assessed is listed on its own, never counted as passed.
+
+```yaml
+- uses: BACKLNK/github-action@v1
+  with:
+    url: ${{ github.event.deployment_status.environment_url }}
+    compare-url: https://www.example.com/
+    api-key: ${{ secrets.BACKLNK_API_KEY }}
+```
+
+Full workflow, inputs and limits: **[BACKLNK/github-action](https://github.com/BACKLNK/github-action)**.
 
 ## Research: who blocks AI crawlers?
 
