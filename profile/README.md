@@ -9,6 +9,7 @@
   <a href="https://backlnk.com"><img alt="Website: backlnk.com" src="https://img.shields.io/badge/website-backlnk.com-2f5bea?style=flat-square"></a>
   <a href="https://backlnk.com/tools"><img alt="17 free SEO and AI-visibility tools" src="https://img.shields.io/badge/free_tools-17-2f5bea?style=flat-square"></a>
   <a href="https://backlnk.com/my/sign-in"><img alt="My Sites: free site tracking" src="https://img.shields.io/badge/My_Sites-free_tracking-2f5bea?style=flat-square"></a>
+  <a href="https://discord.gg/yeqNGwsNVW"><img alt="SEO AEO Lab: the BACKLNK community for SEO, AEO and GEO on Discord" src="https://img.shields.io/badge/Discord-SEO_AEO_Lab-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
   <a href="https://github.com/BACKLNK/backlnk-mcp"><img alt="Remote MCP server for AI agents" src="https://img.shields.io/badge/MCP-remote_server-0f1b2d?style=flat-square"></a>
   <a href="https://github.com/BACKLNK/github-action"><img alt="GitHub Action for pull request previews" src="https://img.shields.io/badge/GitHub_Action-PR_previews-0f1b2d?style=flat-square"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.backlnk"><img alt="Official MCP Registry: com.backlnk/backlnk" src="https://img.shields.io/badge/MCP_Registry-com.backlnk%2Fbacklnk-0f1b2d?style=flat-square"></a>
@@ -34,6 +35,7 @@ gives AI coding agents the same checks through an MCP server.
 | **[GitHub Action for pull requests](https://github.com/BACKLNK/github-action)** | Checks every pull request's preview deployment against production: what is new, fixed and still open, in one PR comment. Same free key. |
 | **[AI Crawler Policy Builder](https://backlnk.com/tools/ai-crawler-policy)** | Allow AI search, block AI training: the exact robots.txt lines, explained per vendor. |
 | **[Checked by BACKLNK badges](https://backlnk.com/tools/badge)** | A small badge for your site that states a passed check (AI crawlers, indexing, llms.txt or HTTPS) and its date; checked again every week, grey when a check fails or gets old. |
+| **[SEO AEO Lab community on Discord](https://discord.gg/yeqNGwsNVW)** | 350+ marketers and SEOs learning how websites get found in Google and how brands get cited by AI assistants: live teardowns, experiments, a shared prompt library, weekly office hours and BACKLNK updates first. |
 | **[Free site monitor](https://backlnk.com/tools/site-monitor)** | A weekly check of robots.txt, noindex, redirects and the sitemap, with an e-mail when something changes. |
 | **[AI Crawler Index & open data](https://backlnk.com/research/ai-crawler-index)** | Every month, which of 25 AI and search crawlers the 10,000 most popular websites block in robots.txt, plus the first study's [dataset](https://backlnk.com/research/ai-crawler-access-2026-11) under CC BY 4.0. |
 
@@ -110,6 +112,19 @@ least one AI training or dataset token, while only **11.3%** block an AI search 
 **[AI Crawler Index](https://backlnk.com/research/ai-crawler-index)** repeats the measurement every month with the same
 method; in November 2026, **15.8%** of the sites blocked GPTBot.
 
+## Join the SEO AEO Lab community
+
+**[SEO AEO Lab](https://discord.gg/yeqNGwsNVW)** is the free Discord community from BACKLNK for SEO, AEO (answer engine optimization), GEO
+(generative engine optimization) and LLMO: how websites get found in Google, and how brands get mentioned, cited and
+recommended by AI assistants such as ChatGPT, Perplexity and Google's AI Overviews.
+
+- **Ask anything** about technical SEO, indexing, structured data, AI crawlers and AI search.
+- **Live teardowns and experiments:** real websites and real tests, with what changed and what did not.
+- **A shared prompt library** for AI-visibility research, and **weekly office hours**.
+- **BACKLNK updates first:** new tools, guides and research are announced in `#backlnk-updates`.
+
+**[Join SEO AEO Lab on Discord →](https://discord.gg/yeqNGwsNVW)**
+
 ## How BACKLNK reports
 
 - **Evidence for every finding:** what was measured, where, and the exact excerpt, never a bare score.
@@ -128,6 +143,10 @@ them out of search engines and AI answers and shows the evidence for every findi
 **Is BACKLNK free?**
 Yes. The tools, the full website audit, My Sites, the site monitor and the API key are free, with fair-use limits (for
 example 100 API checks per key a day).
+
+**Is there a BACKLNK community?**
+Yes. [SEO AEO Lab](https://discord.gg/yeqNGwsNVW) is a free Discord server for SEO, AEO, GEO and LLMO, where marketers and SEOs share
+teardowns, experiments and prompts, ask questions in weekly office hours and get BACKLNK updates first.
 
 **How do I track my website's SEO over time?**
 Sign in to [My Sites](https://backlnk.com/my/sign-in) with a link sent by e-mail and add up to 5 websites. Each run keeps
@@ -166,6 +185,7 @@ your site, or validates an existing one against the llmstxt.org proposal.
   <a href="https://backlnk.com/my/sign-in">My Sites</a> ·
   <a href="https://backlnk.com/developers">Developers</a> ·
   <a href="https://backlnk.com/blog">Guides</a> ·
+  <a href="https://discord.gg/yeqNGwsNVW">Discord</a> ·
   <a href="https://backlnk.com/research/ai-crawler-index">Research</a> ·
   <a href="https://backlnk.com/about">About</a> ·
   <a href="https://backlnk.com/contact">Contact</a>
